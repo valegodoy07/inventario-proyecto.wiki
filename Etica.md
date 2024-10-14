@@ -1,5 +1,5 @@
-Contrato:
-El contrato entre los socios debe incluir cláusulas sobre:
+inventario
+
 
 Distribución de beneficios y responsabilidades: Cada socio debe conocer y aceptar sus responsabilidades y derechos respecto a las ganancias y tareas del proyecto.
 Propiedad intelectual: Todos los desarrollos realizados en conjunto pertenecen a ambos socios por igual.
